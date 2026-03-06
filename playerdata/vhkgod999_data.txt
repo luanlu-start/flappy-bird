@@ -1,0 +1,4 @@
+immortalLevel=3
+coins=99669
+extraLives=9
+slowLevel=3
